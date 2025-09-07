@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-details.css" />
+
+</head>
+<body>
+    
+    <div class="page-content">
+        <!-- Navbar -->
+        <nav class="navbar">
+        <div class="nav-left">
+        <a href="index.html"><div class="logo"><img src="../images/LOGO.jpg"></div></a>        <div class="hamburger" id="hamburger">&#9776;</div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+  
+ <main class="product-details-container">
+
+  <!-- Top: Image + Info -->
+  <div class="product-top">
+    <div class="product-image">
+      <img id="productImage" src="../images/emset super.jpg" alt="Product Image">
+    </div>
+    <div class="product-info">
+      <h2 id="productName">Emset super</h2>
+      <p><strong>Composition:</strong> Quizalofop Ethyl 5% EC <span id="composition"></span></p>
+      <p><strong>Pack Size:</strong> ----<span id="packSize"></span></p>
+      <p><strong>Class:</strong> Herbicide<span id="class"></span></p>
+      <p><strong>Dose:</strong> According to Crop<span id="dose"></span></p>
+      <p><strong>Direction of Use:</strong> Foliar Spray<span id="directionOfUse"></span></p>
+    </div>
+  </div>
+
+  <!-- Bottom: Tabs -->
+  <div class="product-bottom">
+    <div class="product-tabs">
+      <button class="tab-btn active" data-tab="recommendation">Recommendation</button>
+      <button class="tab-btn" data-tab="features">Features</button>
+      <button class="tab-btn" data-tab="modeOfAction">Mode of Action</button>
+      <button class="tab-btn" data-tab="methodTime">Method & Time of Application</button>
+      <button class="tab-btn" data-tab="safety">Safety Instruction & Antidote</button>
+    </div>
+
+    <div class="tab-content" id="recommendation">
+      <table>
+  <thead>
+    <tr>
+      <th rowspan="2">Crop</th>
+      <th rowspan="2">Disease Name</th>
+      <th colspan="3">Dosage </th>
+      <th rowspan="2">Waiting Period(in days)</th>
+    </tr>
+    <tr>
+      <th>Al(gm)</th>
+      <th >Formulation (gm)</th>
+      <th>Dilution in Water (Litre)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Black Gram</td>
+      <td>Dactyloctenium aegyptium</td>
+      <td>37.5–50.0</td>
+      <td>750–1000</td>
+      <td>500</td>
+      <td>52</td>
+    </tr>
+    <tr>
+      <td>Groundnut</td>
+      <td>Echinochloa colonum</td>
+      <td>37.5–50.0</td>
+      <td>750–1000</td>
+      <td>500</td>
+      <td>89</td>
+    </tr>
+    <tr>
+      <td>Cotton</td>
+      <td>Digitaria marginata</td>
+      <td>50.5</td>
+      <td>1000</td>
+      <td>500</td>
+      <td>94</td>
+    </tr>
+    <tr>
+      <td>Groundnut</td>
+      <td>Dinebra retroflexa</td>
+      <td>37.5–50.0</td>
+      <td>750–1000</td>
+      <td>500</td>
+      <td>89</td>
+    </tr>
+    <tr>
+      <td>Soybean</td>
+      <td>Eragrostis spp</td>
+      <td>37.5–50 gm</td>
+      <td>0.75–1.0</td>
+      <td>500–600</td>
+      <td>95</td>
+    </tr>
+    <tr>
+      <td>Black Gram</td>
+      <td>Digitaria sanguinalis</td>
+      <td>37.5–50.0</td>
+      <td>750–1000</td>
+      <td>500</td>
+      <td>52</td>
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+
+    <div class="tab-content" id="features">
+      <p id="featuresText">
+        <ul>
+  <li>Emset Super (Quizalofop Ethyl 5% EC) is a selective, systemic herbicide of the Aryloxyphenoxy-propionates group, used to control narrow-leaf weeds in broadleaf crops.</li>
+  <li>It is a very effective weedicide for the control of narrow-leaf weeds in broadleaf crops.</li>
+  <li>It does not burn the weeds but kills them, preventing regermination.</li>
+  <li>The dead weeds turn into organic manure, boosting plant health and vigor.</li>
+  <li>Emset Super is <strong>not recommended</strong> for paddy, wheat, sorghum, maize, barley, pearl millet, or sugarcane crops.</li>
+  <li>Recommended dosage: 500–600 ml for control of perennial weeds like Kans and Doob.</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="modeOfAction">
+      <p id="modeOfActionText">
+        <ul>
+  <li>Emset Super effectively controls narrow-leaf weeds like <em>Echinochloa</em> spp., Goosegrass, Foxtail, <em>Cynodon</em> (doob), Large crabgrass, <em>Saccharum</em> sp. (kans), <em>Hemarthria</em> sp. (suttu), Wild sorghum, Volunteer paddy, Volunteer maize, Volunteer pearl millet, etc.</li>
+  <li>It is very quickly absorbed by weeds, translocated within the plant, and kills them, preventing regeneration.</li>
+  <li>Because it is quickly absorbed, rain even one hour after spraying does not affect its effectiveness.</li>
+  <li>Weed leaves turn purplish/red within 5–8 days after application, and are completely killed within 10–15 days.</li>
+</ul>
+</p>
+    </div>
+
+    <div class="tab-content" id="methodTime">
+      <p id="methodTimeText">
+         <ul>
+  <li>---</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="safety">
+      <ul>
+  <li>--</li>
+</ul>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">© 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>

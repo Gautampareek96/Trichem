@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-details.css" />
+
+</head>
+<body>
+    <div class="page-content">
+        <!-- Navbar -->
+        <nav class="navbar">
+        <div class="nav-left">
+        <a href="index.html"><div class="logo"><img src="../images/LOGO.jpg"></div></a>        <div class="hamburger" id="hamburger">&#9776;</div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+  
+ <main class="product-details-container">
+
+  <!-- Top: Image + Info -->
+  <div class="product-top">
+    <div class="product-image">
+      <img id="productImage" src="../images/chemcore.jpg" alt="Product Image">
+    </div>
+    <div class="product-info">
+      <h2 id="productName">Chemcore</h2>
+      <p><strong>Composition:</strong> Chlorantraniliprole 18.5% w/w SC <span id="composition"></span></p>
+      <p><strong>Pack Size:</strong> ----<span id="packSize"></span></p>
+      <p><strong>Class:</strong> Insecticide<span id="class"></span></p>
+      <p><strong>Dose:</strong> According to Crop<span id="dose"></span></p>
+      <p><strong>Direction of Use:</strong> Foliar Spray<span id="directionOfUse"></span></p>
+    </div>
+  </div>
+
+  <!-- Bottom: Tabs -->
+  <div class="product-bottom">
+    <div class="product-tabs">
+      <button class="tab-btn active" data-tab="recommendation">Recommendation</button>
+      <button class="tab-btn" data-tab="features">Features</button>
+      <button class="tab-btn" data-tab="modeOfAction">Mode of Action</button>
+      <button class="tab-btn" data-tab="methodTime">Method & Time of Application</button>
+      <button class="tab-btn" data-tab="safety">Safety Instruction & Antidote</button>
+    </div>
+
+    <div class="tab-content" id="recommendation">
+      <table>
+  <thead>
+    <tr>
+      <th>Major Crop(s)</th>
+      <th>Common Name of Pest(s)</th>
+      <th>Dosage/HA (a.i g)</th>
+      <th>Dosage/HA (Formulation ml)</th>
+      <th>Dilution in Water (Litre)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Pigeon Pea</td>
+      <td>Gram pod borer, Pod fly</td>
+      <td>30</td>
+      <td>150</td>
+      <td>500–750</td>
+    </tr>
+    <tr>
+      <td>Black Gram</td>
+      <td>Pod Borer</td>
+      <td>20</td>
+      <td>100</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Cotton</td>
+      <td>American Boll Worm, Spotted bollworm, Tobacco caterpillars</td>
+      <td>30</td>
+      <td>150</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Bittergourd</td>
+      <td>Fruit Borers & caterpillars</td>
+      <td>20–25</td>
+      <td>100–125</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Sugarcane</td>
+      <td>Termite, Early shoot borer, Top borer</td>
+      <td>100–125, 75</td>
+      <td>500–625, 375</td>
+      <td>1000</td>
+    </tr>
+    <tr>
+      <td>Bengal Gram</td>
+      <td>Pod borer</td>
+      <td>25</td>
+      <td>125</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Tomato</td>
+      <td>Fruit borer</td>
+      <td>30</td>
+      <td>150</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Rice</td>
+      <td>Stem borer, Leaf borer</td>
+      <td>30</td>
+      <td>150</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Cabbage</td>
+      <td>Diamondback moth</td>
+      <td>10</td>
+      <td>50</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Brinjal</td>
+      <td>Fruit and Shoot Borer</td>
+      <td>40</td>
+      <td>200</td>
+      <td>500–750</td>
+    </tr>
+    <tr>
+      <td>Okra</td>
+      <td>Fruit Borer</td>
+      <td>25</td>
+      <td>125</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Maize</td>
+      <td>Spotted Stem Borer, Pink Stem Borer</td>
+      <td>40</td>
+      <td>200</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Chilli</td>
+      <td>Fruit Borer</td>
+      <td>30</td>
+      <td>150</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Groundnut</td>
+      <td>Tobacco caterpillars</td>
+      <td>30</td>
+      <td>150</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Soybean</td>
+      <td>Green semiloopers, Stem fly, Girdle Beetle</td>
+      <td>30</td>
+      <td>150</td>
+      <td>500–750</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+
+    <div class="tab-content" id="features">
+      <p id="featuresText">
+        <ul>
+  <li>Chemcore (Chlorantraniliprole (CAP)) is a plant systemic insecticide that belongs to the group anthranilic diamide, which has a unique mode of action called Ryanodine Receptor Activators that disrupt normal muscle functions within the pest.</li>
+  <li>Activation leads to the unregulated release of Ca<sup>2+</sup> (Calcium) from the sarcoplasmic reticulum muscle cells, resulting in impaired muscle paralysis, feeding cessation, lethargy, and eventually insect death.</li>
+  <li>High larvicidal potency works through ingestion.</li>
+  <li>Excellent ovi-larvicidal activity.</li>
+  <li>Rapid damage control because of quick feeding cessation.</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="modeOfAction">
+      <p id="modeOfActionText">
+        <ul>
+  <li><strong>For Sugarcane:</strong> Drenching/soil drenching in sugarcane crop for control of termites, early shoot borer, and top borer at the time of planting.</li>
+  <li><strong>For Other Crops:</strong> Spray at ETL of the pest population, preferably during the vegetative stage or at the onset of flowering.</li>
+</ul>
+
+</p>
+    </div>
+
+    <div class="tab-content" id="methodTime">
+      <p id="methodTimeText">
+         <ul>
+  <li>---</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="safety">
+      <ul>
+  <li>--</li>
+</ul>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">© 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>

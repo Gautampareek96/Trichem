@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-details.css" />
+
+</head>
+<body>
+    <div class="page-content">
+        <!-- Navbar -->
+        <nav class="navbar">
+        <div class="nav-left">
+<a href="index.html"><div class="logo"><img src="../images/LOGO.jpg"></div></a>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+  
+ <main class="product-details-container">
+
+  <!-- Top: Image + Info -->
+  <div class="product-top">
+    <div class="product-image">
+      <img id="productImage" src="../images/Blaster.jpg" alt="Product Image">
+    </div>
+    <div class="product-info">
+      <h2 id="productName">Blaster</h2>
+      <p><strong>Composition:</strong> Emamectin Benzoate 5% SG <span id="composition"></span></p>
+      <p><strong>Pack Size:</strong> 250 gm, 500gm<span id="packSize"></span></p>
+      <p><strong>Class:</strong> Insecticide<span id="class"></span></p>
+      <p><strong>Dose:</strong> According to Crop<span id="dose"></span></p>
+      <p><strong>Direction of Use:</strong> Foliar Spray<span id="directionOfUse"></span></p>
+    </div>
+  </div>
+
+  <!-- Bottom: Tabs -->
+  <div class="product-bottom">
+    <div class="product-tabs">
+      <button class="tab-btn active" data-tab="recommendation">Recommendation</button>
+      <button class="tab-btn" data-tab="features">Features</button>
+      <button class="tab-btn" data-tab="modeOfAction">Mode of Action</button>
+      <button class="tab-btn" data-tab="methodTime">Method & Time of Application</button>
+      <button class="tab-btn" data-tab="safety">Safety Instruction & Antidote</button>
+    </div>
+
+    <div class="tab-content" id="recommendation">
+      <table>
+      <thead>
+        <tr>
+          <th>CROP</th>
+          <th>PESTS</th>
+          <th>CIB DOSE / Ha </th>
+          <th>WATER VOLUME LITRE / Ha</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cotton</td>
+          <td>Boll worms</td>
+          <td>190-220 gm</td>
+          <td>500</td>
+        </tr>
+        <tr>
+          <td>Okra</td>
+          <td>Fruit & Shoot Borer	</td>
+          <td>135-170</td>
+          <td>500</td>
+        </tr>
+        <tr>
+          <td>Cabbage</td>
+          <td>DBM</td>
+          <td>150-200 gm</td>
+          <td>500</td>
+        </tr>
+        <tr>
+          <td>Chilli</td>
+          <td>Fruit Borer, Thrips, Mites</td>
+          <td>200 gm</td>
+          <td>500</td>
+        </tr>
+        <tr>
+          <td>Brinjal</td>
+          <td>Fruit and Shoot borer</td>
+          <td>200 gm</td>
+          <td>500</td>
+        </tr>
+        <tr>
+          <td>Redgram</td>
+          <td>Pod borer	</td>
+          <td>220 gm</td>
+          <td>500-750</td>
+        </tr>
+        <tr>
+          <td>Grapes</td>
+          <td>Thrips</td>
+          <td>110-220</td>
+          <td>500-1000</td>
+        </tr>
+        <tr>
+          <td>Chick Pea</td>
+          <td>Pod borer	</td>
+          <td>220 gm</td>
+          <td>500</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="tab-content" id="features">
+      <p id="featuresText">
+        <ul>
+          <li>Blaster contains emamectin benzoate 5% SG.</li>
+          <li>Blaster is a modern insecticide belongs to Avermectin group of insecticide.</li>
+          <li>It is good for controlling Lepidopteran and sucking pests such as bollworms in cotton and fruit and shoot borers in okra, thrips and mites.</li>
+          <li>No phytotoxicity has been reported when used as recommended.</li>
+          <li>Blaster has soluble granular formulation which gives greater solubility in water.</li>
+          <li>It has both contact and stomach action, thus gives effective control of caterpillars.</li>
+          <li>It is rapidly absorbed into foliage.</li>
+          <li>It has good translaminar action thus controls the caterpillars present on the lower surface of the leaves.</li>
+          <li>It is almost compatible with other insecticides.</li>
+          <li>It is a good larvicide having anti-feedent effect.</li>
+          <li>Quick action: The caterpillars stop feeding to crops just after ingestion.</li>
+          <li>Larvae die within 2–4 days of ingestion.</li>
+          <li>It has a good rain-fastness of 4 hours.</li>
+          <li>It is a naturally derived insecticide thus does not harm most beneficial insects.</li>
+          <li>It is suitable for Integrated Pest Management (IPM) system.</li>
+          <li>It is almost compatible with other insecticides.</li>
+        </ul> 
+      </p>
+    </div>
+
+    <div class="tab-content" id="modeOfAction">
+      <p id="modeOfActionText">
+        <ul>
+          <li>Blaster is a non-systemic insecticide with stomach action, thus it must be ingested by the larvae to be most effective.</li>
+          <li>Blaster is a non-systemic insecticide with stomach action, thus it must be ingested by the larvae to be most effective.</li>
+          <li>It acts on nerve cells to suppress muscle contraction; as a result, the insect is paralyzed immediately after ingestion.</li>
+          <li>Affected larvae after paralysis will die subsequently in 2–4 days.</li>
+          <li>Larvae stop feeding within hours of ingestion, preventing subsequent crop damage.</li>
+        </ul>
+</p>
+    </div>
+
+    <div class="tab-content" id="methodTime">
+      <p id="methodTimeText">
+         <ul>
+  <li>Foliar spray is recommended.</li>
+  <li>Apply BLASTER when the incidence of larvae is first observed and repeat applications as necessary.</li>
+  <li>Add the required quantity of Perform in a small quantity of clean water and stir.</li>
+  <li>Add the remaining recommended amount of clean water and mix well with stirring.</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="safety">
+      <ul>
+  <li>BLASTER spray should be advisable.</li>
+  <li>Ensure full coverage of foliage.</li>
+  <li>Use proper recommended water volume for better results.</li>
+  <li>Wear safety equipment such as gloves, aprons, masks, etc.</li>
+  <li>Do not smoke, drink, eat, or chew anything while spraying.</li>
+  <li>Avoid contact with mouth, eyes, and skin.</li>
+  <li>Avoid inhalation of the spray mist, fog, and vapors.</li>
+  <li>Take a bath properly after application.</li>
+  <li><strong>Antidote:</strong> No specific antidote is known. Treat symptomatically.</li>
+</ul>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">© 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>

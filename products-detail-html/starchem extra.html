@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-details.css" />
+
+</head>
+<body>
+    
+    <div class="page-content">
+        <!-- Navbar -->
+        <nav class="navbar">
+        <div class="nav-left">
+        <a href="index.html"><div class="logo"><img src="../images/LOGO.jpg"></div></a>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+  
+ <main class="product-details-container">
+
+  <!-- Top: Image + Info -->
+  <div class="product-top">
+    <div class="product-image">
+      <img id="productImage" src="../images/starchem extra.jpg" alt="Product Image">
+    </div>
+    <div class="product-info">
+      <h2 id="productName">Starchem Extra</h2>
+      <p><strong>Composition:</strong> Pendimethalin 38.7% CS <span id="composition"></span></p>
+      <p><strong>Pack Size:</strong> ----<span id="packSize"></span></p>
+      <p><strong>Class:</strong> Herbicide<span id="class"></span></p>
+      <p><strong>Dose:</strong> According to Crop<span id="dose"></span></p>
+      <p><strong>Direction of Use:</strong> Foliar Spray<span id="directionOfUse"></span></p>
+    </div>
+  </div>
+
+  <!-- Bottom: Tabs -->
+  <div class="product-bottom">
+    <div class="product-tabs">
+      <button class="tab-btn active" data-tab="recommendation">Recommendation</button>
+      <button class="tab-btn" data-tab="features">Features</button>
+      <button class="tab-btn" data-tab="modeOfAction">Mode of Action</button>
+      <button class="tab-btn" data-tab="methodTime">Method & Time of Application</button>
+      <button class="tab-btn" data-tab="safety">Safety Instruction & Antidote</button>
+    </div>
+
+    <div class="tab-content" id="recommendation">
+      <table>
+  <tr>
+    <th>CROP</th>
+    <th>WEED</th>
+    <th>CIB DOSE</th>
+    <th>WATER VOLUME LITRE/HA</th>
+  </tr>
+  <tr>
+    <td>Soybean</td>
+    <td>Echinochloa colonum, Dinebra arabica, Digitaria sanguinalis, Brachiaria mutica, Dactyloctinum, Portulaca oleracea, Amaranthus viridis, Euphorbia geniculata, Cleome viscosa</td>
+    <td>1500–1750 ml</td>
+    <td>500</td>
+  </tr>
+  <tr>
+    <td>Cotton</td>
+    <td>Digitaria sanguinalis, Echinochloa colonum, Dinebra arabica, Eragrostis minor, Lantana camara, Brachiaria mutica, Portulaca oleracea, Amaranthus spp, Commelina communis, Parthenium hysterophorus</td>
+    <td>1500–1750 ml</td>
+    <td>500</td>
+  </tr>
+  <tr>
+    <td>Chilli</td>
+    <td>Echinochloa colonum, Dinebra arabiaca, Brachiaria mutica, Portulaca oleracea, Amaranthus spp., Commelina communis, Parthenium hysterophorus, Chenopodium album, Digera arvensis, Physalis minima</td>
+    <td>1500–1750 ml</td>
+    <td>500</td>
+  </tr>
+  <tr>
+    <td>Onion</td>
+    <td>Echinochloa spp, Dinebra arabica, Digitaria sanguinalis, Dactyloctinum aegyptium, Commelina spp, Portulaca oleracea, Amaranthus viridis, Digera arvensis, Trianthema portulucastrum</td>
+    <td>1500–1750 ml</td>
+    <td>500</td>
+  </tr>
+</table>
+    </div>
+
+    <div class="tab-content" id="features">
+      <p id="featuresText">
+        <ul>
+  <li>starchem extra contain Pendimethalin 38.7% CS</li>
+  <li>It is a broad-spectrum and selective herbicide</li>
+  <li>It is a pre-emergence and pre plant incorporation herbicide for the use in Soybean, Cotton, Chilli and Onion</li>
+  <li>It is applied before emergence of weeds, within 0-4 days of sowing/transplanting</li>
+  <li>It belongs to Dinitroaniline group of herbicides which inhabits growth and reduces cell division</li>
+  <li>It has residual Control – Kills the weeds that will emerge</li>
+  <li>Advanced micro capsulated formulation (CS): It can be applied in dry conditions without the risk of evaporation</li>
+  <li>It is one shot solution of annual grasses, Sedges and broad-leaved weeds</li>
+  <li>It is absorbed through both the leaf and roots and inhabits the cell division & cell elongation</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="modeOfAction">
+      <p id="modeOfActionText">
+        <ul>
+  <li>It belongs to Dinitroaniline group of herbicides which acts by inhibiting the root growth by disruption of cell division and elongation.</li>
+  <li>After the application it quickly spread on soil.</li>
+  <li>It alters in the cell wall formation in both root and shoot resulting in plant death by lack of new cell formation</li>
+</ul>
+</p>
+    </div>
+
+    <div class="tab-content" id="methodTime">
+      <p id="methodTimeText">
+         <ul>
+  <li>It can be used as foliar spray by using Knapsack Sprayers fitted with Flat Fan or Flood Jet Type of Nozzle</li>
+  <li>Add recommended quantity of starchem extra into little amount of water and mix well. In the last add remaining full amount of recommended water and mix it well by continuous steering and spray uniformly immediately after transplanting to 4 of days of transplanting/sowing.</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="safety">
+      <ul>
+  <li>Do not spray during Foggy climate</li>
+  <li>Use clean water for preparing spray solution</li>
+  <li>Wear safety equipment’s such as gloves, aprons, masks, etc.</li>
+  <li>Choose the correct nozzle for spray</li>
+  <li>Spray in the direction of wind</li>
+  <li>Avoid drift of spray into adjoining crop field</li>
+  <li>Do not smoke, drink, eat and chew anything while spraying</li>
+  <li>Avoid contact with mouth, eyes and skin</li>
+  <li>Avoid inhalation the spray mist, fog and vapors</li>
+  <li>Take bath properly after application</li>
+  <li>Antidote – No specific antidote is known. Treat symptomatically</li>
+</ul>
+
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">© 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>

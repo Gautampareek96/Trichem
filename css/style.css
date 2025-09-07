@@ -1,0 +1,714 @@
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Base navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #004d40;
+  color: white;
+  padding: 1rem 1.5rem;
+  z-index: 800;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+/* Group logo + hamburger */
+.nav-left {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Push items to edges */
+  width: 100%; /* Allow full width */
+}
+
+.logo img {
+  max-width: 120px;  /* or any width you want */
+  height: auto;      /* keep aspect ratio */
+  display: block;    /* remove inline spacing */
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Nav links - desktop */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+/* Slideshow Container */
+.slideshow-container {
+  margin-top: 80px;
+  z-index: 1;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+  z-index: 0;
+}
+
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* Dots */
+.dot-container {
+  position: absolute;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+.dot {
+  display: inline-block;
+  width: 16px;
+  height: 4px;
+  margin: 0 5px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: white;
+}
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #004d40;
+    padding: 1rem 1.5rem;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    gap: 1rem;
+    margin-top: 0px;
+    margin-bottom: 0px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  .slideshow-container {
+    height: 40vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 1rem;
+
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  .dot {
+    width: 12px;
+    height: 4px;
+  }
+margin
+  .slideshow-container {
+    height: 30vh;
+  }
+}
+/* Arrow buttons */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  color: rgb(148, 230, 94);
+  padding: 0 10px;
+  cursor: pointer;
+  user-select: none;
+  z-index: 2;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+
+/* Shared container styling */
+.pestcides,
+.fungicides {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  padding: 2rem;
+  background-color: #FEFEFE;
+  color: #004d40;
+  margin: 2rem auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  gap: 2rem;
+  flex-wrap: wrap;
+  max-width: 1200px;
+}
+
+/* Image styling (shared) */
+.pesticidesimg,
+.fungi,
+.wormicides {
+  flex: 1;
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Text container shared */
+.organic,
+.lab,
+.fungus {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Paragraphs */
+.pestcides p,
+.fungicides p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+/* Know More button */
+.know-more-btn {
+  align-self: flex-start;
+  padding: 0.6rem 1.4rem;
+  background-color: #004d40;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.know-more-btn:hover {
+  background-color: #00695c;
+}
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  .pestcides,
+  .fungicides {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .pesticidesimg,
+  .fungi,
+  .wormicides {
+    max-width: 100%;
+    margin: 1rem 0;
+  }
+
+  .organic,
+  .lab,
+  .fungus {
+    margin: 0;
+    align-items: center;
+  }
+
+  .know-more-btn {
+    align-self: center;
+  }
+}
+
+.card-carousel-container {
+  position: relative;
+  width: 80%;
+  margin: 0 auto;
+  overflow: visible;
+  padding: 2rem 0;
+  background-color: #f9f9f9;
+}
+
+.card-carousel {
+  display: flex;
+  margin-right: 5%;
+  margin-left: 5%;
+  gap: 1.5rem;
+  transition: transform 0.4s ease;
+  scroll-behavior: smooth;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.card-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: 0 0 300px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.card a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #e60000;
+  transition: color 0.3s ease;
+}
+
+.card a:hover {
+  color: #b00000;
+}
+
+/* Arrow Buttons */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  border: none;
+  background-color: #007aff;
+  color: white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 0.8;
+}
+
+.carousel-btn:hover {
+  opacity: 1;
+}
+
+.carousel-btn.left {
+  left: 10px;
+}
+
+.carousel-btn.right {
+  right: 10px;
+}
+
+.site-footer {
+  background-color: #004d40;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  flex-shrink: 0;
+  z-index: 0;
+  width: 100%;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-social p {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 32px;
+  height: 32px;
+  transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+.footer-links {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.login-card {
+  max-width: 400px;
+  margin: 8rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-card h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-form label {
+  text-align: left;
+  font-weight: bold;
+  color: #555;
+}
+
+.login-form input {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  flex: 1;
+  padding-right: 2.5rem; /* space for the icon */
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.login-form button {
+  padding: 0.75rem;
+  background-color: #0077cc;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+  background-color: #005fa3;
+}
+
+.signup-link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.signup-link a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+.signup-card {
+  max-width: 800px;
+  margin-top: 50px;
+  margin: 100px auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.signup-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.signup-form label {
+  display: block;
+  margin: 1rem 0 0.5rem;
+  font-weight: 600;
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.password-wrapper,
+.confirm-password-wrapper {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.signup-form button {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #007BFF;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signup-form button:hover {
+  background-color: #0056b3;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.login-link a {
+  color: #007BFF;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Full height and column layout */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Content grows to fill space, pushes footer down */
+.page-content {
+  flex: 1 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fix for carousel and slideshow images */
+.slideshow-container img,
+.card-carousel img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Ensure footer doesn't overlap */
+.site-footer {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  width: 100%;
+  margin-top: auto;
+}
+
+/* Reset all anchor link styles */
+a {
+  color: inherit; /* Uses parent color */
+  text-decoration: none;
+}
+
+/* Optional: Add hover effects if needed */
+a:hover {
+  text-decoration: underline;
+  color: #0077cc; /* Or any color you prefer on hover */
+}
+
+.toggle-password {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Contact Page Styles */
+.info-section {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f4f4;
+  min-height: 70vh;
+}
+
+.info-text {
+  background: #fff;
+  margin-top: 60px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+}
+
+.info-text p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #333;
+  text-align: center;
+}
+
+
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #007bff;
+}
+
+.contact-form button {
+  background-color: #007bff;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-details.css" />
+
+</head>
+<body>
+    
+    <div class="page-content">
+        <!-- Navbar -->
+        <nav class="navbar">
+        <div class="nav-left">
+        <a href="index.html"><div class="logo"><img src="../images/LOGO.jpg"></div></a>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+  
+ <main class="product-details-container">
+
+  <!-- Top: Image + Info -->
+  <div class="product-top">
+    <div class="product-image">
+      <img id="productImage" src="../images/chabuk.jpg" alt="Product Image">
+    </div>
+    <div class="product-info">
+      <h2 id="productName">Chabuk</h2>
+      <p><strong>Composition:</strong> Paclobutrazol 40% SC <span id="composition"></span></p>
+      <p><strong>Pack Size:</strong> ----<span id="packSize"></span></p>
+      <p><strong>Class:</strong> Fungicides<span id="class"></span></p>
+      <p><strong>Dose:</strong> According to Crop<span id="dose"></span></p>
+      <p><strong>Direction of Use:</strong> Foliar Spray<span id="directionOfUse"></span></p>
+    </div>
+  </div>
+
+  <!-- Bottom: Tabs -->
+  <div class="product-bottom">
+    <div class="product-tabs">
+      <button class="tab-btn active" data-tab="recommendation">Recommendation</button>
+      <button class="tab-btn" data-tab="features">Features</button>
+      <button class="tab-btn" data-tab="modeOfAction">Mode of Action</button>
+      <button class="tab-btn" data-tab="methodTime">Method & Time of Application</button>
+      <button class="tab-btn" data-tab="safety">Safety Instruction & Antidote</button>
+    </div>
+
+    <div class="tab-content" id="recommendation">
+      <table border="1">
+  <thead>
+    <tr>
+      <th>CROP</th>
+      <th>Application Time</th>
+      <th>Dose (ml/Ha)</th>
+      <th>Water volume (L/Ha)</th>
+      <th>PHI (in days)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Pigeon pea</td>
+      <td>Flower initiation stage</td>
+      <td>75</td>
+      <td>500</td>
+      <td>48</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+
+    <div class="tab-content" id="features">
+      <p id="featuresText">
+        <ul>
+  <li><strong>Manager</strong>  – chabuk controls the growth of apical meristems and allows nutrition to flow in all directions.</li>
+  <li><strong>Proliferate Branching</strong> – chabuk helps in profuse branching of the plant.</li>
+  <li><strong>Blossom Branching</strong> – chabuk helps to grow more flowers at short internodal distances.</li>
+  <li><strong>Yield Booster</strong> – Helps in early fruit setting, increasing weight of fruits/tubers and reduces flower drop ultimately leading to yield enhancement.</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="modeOfAction">
+      <p id="modeOfActionText">
+        <ul>
+  <li>It’s mode of action is inhibition of gibberellic acid biosynthesis.</li>
+  <li>It affects the isoprenoid pathway and alters the levels of plant hormones by inhibiting gibberellin synthesis and increasing cytokinins level.</li>
+  <li>Results in consequent reduction in stem elongation.</li>
+</ul>
+</p>
+    </div>
+
+    <div class="tab-content" id="methodTime">
+      <p id="methodTimeText">
+         <ul>
+  <li>At flower initiation stage</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="safety">
+      <ul>
+  <li>--</li>
+</ul>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">© 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-details.css" />
+
+</head>
+<body>
+    
+    <div class="page-content">
+        <!-- Navbar -->
+        <nav class="navbar">
+        <div class="nav-left">
+        <a href="index.html"><div class="logo"><img src="../images/LOGO.jpg"></div></a>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+  
+ <main class="product-details-container">
+
+  <!-- Top: Image + Info -->
+  <div class="product-top">
+    <div class="product-image">
+      <img id="productImage" src="../images/reguard top.jpg" alt="Product Image">
+    </div>
+    <div class="product-info">
+      <h2 id="productName">Reguard Top</h2>
+      <p><strong>Composition:</strong> Azoxystrobin 18.2% w/w + Difenoconazole 11.4% w/w SC <span id="composition"></span></p>
+      <p><strong>Pack Size:</strong> ----<span id="packSize"></span></p>
+      <p><strong>Class:</strong> Fungicides<span id="class"></span></p>
+      <p><strong>Dose:</strong> According to Crop<span id="dose"></span></p>
+      <p><strong>Direction of Use:</strong> Foliar Spray<span id="directionOfUse"></span></p>
+    </div>
+  </div>
+
+  <!-- Bottom: Tabs -->
+  <div class="product-bottom">
+    <div class="product-tabs">
+      <button class="tab-btn active" data-tab="recommendation">Recommendation</button>
+      <button class="tab-btn" data-tab="features">Features</button>
+      <button class="tab-btn" data-tab="modeOfAction">Mode of Action</button>
+      <button class="tab-btn" data-tab="methodTime">Method & Time of Application</button>
+      <button class="tab-btn" data-tab="safety">Safety Instruction & Antidote</button>
+    </div>
+
+    <div class="tab-content" id="recommendation">
+      <table border="1">
+  <thead>
+    <tr>
+      <th>Crop</th>
+      <th>Disease</th>
+      <th>CIB Dose (ml/ha)</th>
+      <th>Dilution in Water (L/ha)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cotton</td>
+      <td>Leaf spot, grey mildew</td>
+      <td>500 ml</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Sugarcane</td>
+      <td>Red spot, Smut, Rust</td>
+      <td>400 ml</td>
+      <td>400</td>
+    </tr>
+    <tr>
+      <td>Wheat</td>
+      <td>Rust and Powdery mildew</td>
+      <td>500 ml</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Tomato</td>
+      <td>Early and late blight</td>
+      <td>500 ml</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Paddy</td>
+      <td>Sheath blight and blast</td>
+      <td>500 ml</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Onion</td>
+      <td>Purple blotch, Stemphylium blight, Downey mildew</td>
+      <td>500 ml</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Maize</td>
+      <td>Blight and Downey mildew</td>
+      <td>500 ml</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Chilli</td>
+      <td>Anthracnose and Powdery Mildew</td>
+      <td>500 ml</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Turmeric</td>
+      <td>Leaf blotch, Leaf spot, Rhizome rot</td>
+      <td>500 ml</td>
+      <td>500</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+
+    <div class="tab-content" id="features">
+      <p id="featuresText">
+        <ul>
+    <li><strong>Powerful Combination:</strong> Synergy of two advanced chemistries with multisite action.</li>
+    <li><strong>Double Efficiency:</strong> Rapid uptake through plant parts, inhibits spore germination, and provides translaminar and xylem mobility within the plant to reduce disease spread.</li>
+    <li><strong>Wide Spectrum Usage:</strong> Suitable for fruits, vegetables, field crops, and garden plants.</li>
+    <li><strong>Long Lasting Control:</strong> Offers preventive, curative, and systemic action.</li>
+  </ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="modeOfAction">
+      <p id="modeOfActionText">
+        <ul>
+  <li>It’s a dual systemic fungicide which inhibits spore germination at the early stage of fungal development, protecting crops against invasion by fungal pathogens.</li>
+  <li>Systemic fungicide: absorbed by leaves, roots, and seeds.</li>
+  <li>Preventive and curative action.</li>
+</ul>
+</p>
+    </div>
+
+    <div class="tab-content" id="methodTime">
+      <p id="methodTimeText">
+         <ul>
+  <li>Apply as a protectant.</li>
+  <li>Repetitive use at 10-days interval under moderate to heavy disease pressure.</li>
+  <li>Apply at 15-days interval under low disease pressure.</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="safety">
+      <ul>
+  <li>Uniform spray should be advisable.</li>
+  <li>Do not mix with bare hands.</li>
+  <li>Keep away from foodstuffs, empty foodstuff containers and animals.</li>
+  <li>Wear safety equipment such as gloves, aprons, masks, etc.</li>
+  <li>Do not smoke, drink, eat or chew anything while broadcasting.</li>
+  <li>Avoid contact with mouth, eyes and skin.</li>
+  <li>Take bath properly after application.</li>
+  <li>Antidote – No specific antidote is known. Treat symptomatically.</li>
+</ul>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">© 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>

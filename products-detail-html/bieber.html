@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-details.css" />
+
+</head>
+<body>
+    <div class="page-content">
+        <!-- Navbar -->
+        <nav class="navbar">
+        <div class="nav-left">
+<a href="index.html"><div class="logo"><img src="../images/LOGO.jpg"></div></a>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+  
+ <main class="product-details-container">
+
+  <!-- Top: Image + Info -->
+  <div class="product-top">
+    <div class="product-image">
+      <img id="productImage" src="../images/Bieber.png" alt="Product Image">
+    </div>
+    <div class="product-info">
+      <h2 id="productName">Bieber</h2>
+      <p><strong>Composition:</strong> Dinotefuran 20% SG <span id="composition"></span></p>
+      <p><strong>Pack Size:</strong> 250 gm, 500gm<span id="packSize"></span></p>
+      <p><strong>Class:</strong> Insecticide<span id="class"></span></p>
+      <p><strong>Dose:</strong> According to Crop<span id="dose"></span></p>
+      <p><strong>Direction of Use:</strong> Foliar Spray<span id="directionOfUse"></span></p>
+    </div>
+  </div>
+
+  <!-- Bottom: Tabs -->
+  <div class="product-bottom">
+    <div class="product-tabs">
+      <button class="tab-btn active" data-tab="recommendation">Recommendation</button>
+      <button class="tab-btn" data-tab="features">Features</button>
+      <button class="tab-btn" data-tab="modeOfAction">Mode of Action</button>
+      <button class="tab-btn" data-tab="methodTime">Method & Time of Application</button>
+      <button class="tab-btn" data-tab="safety">Safety Instruction & Antidote</button>
+    </div>
+
+    <div class="tab-content" id="recommendation">
+      <table>
+      <thead>
+        <tr>
+          <th>CROP</th>
+          <th>MAJOR PEST</th>
+          <th>DOSE (g/acre)</th>
+          <th>DILUTION (L/acre)</th>
+          <th>PHI (in days)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cotton</td>
+          <td>White Fly, Jassids, Aphids &amp; Thrips</td>
+          <td>50-60</td>
+          <td>200</td>
+          <td>15</td>
+        </tr>
+        <tr>
+          <td>Rice</td>
+          <td>Brown plant hopper</td>
+          <td>60-80</td>
+          <td>200</td>
+          <td>21</td>
+        </tr>
+        <tr>
+          <td>Vegetables, Pulses &amp; Other Crops</td>
+          <td>
+            Aphids, Whiteflies, Thrips, Leafhoppers, Leafminers, Sawflies, Mole Cricket,
+            White Grubs, Lacebugs, Beetles, Mealybugs
+          </td>
+          <td>50-60</td>
+          <td>200</td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="tab-content" id="features">
+      <p id="featuresText">
+        <ul>
+          <li> Fast Action: Systemic insecticide quickly gets absorbed into the plant parts effectively kill the target pests.</li>
+          <li> Unique mode of action: Effective and longer duration control over the population of target pests that are resistant to existing molecules.</li>
+          <li> Translaminar activity: Helps in killing the pests hidden underside of the leaves.</li>
+          <li> Phytotonic Effect: Keeps the crop green and healthy which results in increase.</li>
+          <li> Rain Fastness: Quickly absorbed by the leaves and remain effective even if it rains 3hrs after the Nowko application.</li>
+        </ul> 
+      </p>
+    </div>
+
+    <div class="tab-content" id="modeOfAction">
+      <p id="modeOfActionText">
+        <ul>
+          <li> Bieber disrupts nervous system mechanism of the targeted insect when the insect either ingests or absorbs the active into its body.</li>
+        </ul> </p>
+    </div>
+
+    <div class="tab-content" id="methodTime">
+      <p id="methodTimeText">
+        <ul>
+          <li> Spray to be initiated when pest population reach Economic Threshold Level (ETL).</li>
+        </ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="safety">
+      <ul>
+          <li>  Uniform spray should be advisable.</li>
+          <li>  Use proper recommended water volume for batter result.</li>
+          <li>  Wear safety equipment’s such as gloves, aprons, masks, etc</li>
+          <li>  Do not smoke, drink, eat and chew anything while broadcasting.</li>
+          <li>  Avoid contact with mouth, eyes and skin.</li>
+          <li>  Avoid inhalation the spray mist, fog and vapors.</li>
+          <li>  Take bath properly after application.</li>
+          <li>  Antidote – No specific antidote is known. Treat symptomatically.</li>
+        </ul> 
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">© 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>

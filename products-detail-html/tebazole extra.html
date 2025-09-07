@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-details.css" />
+
+</head>
+<body>
+    
+    <div class="page-content">
+        <!-- Navbar -->
+        <nav class="navbar">
+        <div class="nav-left">
+        <a href="index.html"><div class="logo"><img src="../images/LOGO.jpg"></div></a>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+  
+ <main class="product-details-container">
+
+  <!-- Top: Image + Info -->
+  <div class="product-top">
+    <div class="product-image">
+      <img id="productImage" src="../images/tebazole extra.jpg" alt="Product Image">
+    </div>
+    <div class="product-info">
+      <h2 id="productName">tebazole extra</h2>
+      <p><strong>Composition:</strong> Azoxystrobin 11%+Tebuconazole 18.3% SC <span id="composition"></span></p>
+      <p><strong>Pack Size:</strong> ----<span id="packSize"></span></p>
+      <p><strong>Class:</strong> Fungicides<span id="class"></span></p>
+      <p><strong>Dose:</strong> According to Crop<span id="dose"></span></p>
+      <p><strong>Direction of Use:</strong> Foliar Spray<span id="directionOfUse"></span></p>
+    </div>
+  </div>
+
+  <!-- Bottom: Tabs -->
+  <div class="product-bottom">
+    <div class="product-tabs">
+      <button class="tab-btn active" data-tab="recommendation">Recommendation</button>
+      <button class="tab-btn" data-tab="features">Features</button>
+      <button class="tab-btn" data-tab="modeOfAction">Mode of Action</button>
+      <button class="tab-btn" data-tab="methodTime">Method & Time of Application</button>
+      <button class="tab-btn" data-tab="safety">Safety Instruction & Antidote</button>
+    </div>
+
+    <div class="tab-content" id="recommendation">
+      <table border="1">
+  <thead>
+    <tr>
+      <th>Crop</th>
+      <th>Disease</th>
+      <th>CIB Dose (ml/ha)</th>
+      <th>Dilution in Water (L/ha)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Rice</td>
+      <td>Sheath blight</td>
+      <td>750 ml</td>
+      <td>800</td>
+    </tr>
+    <tr>
+      <td>Wheat</td>
+      <td>Yellow rust</td>
+      <td>750</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Chilli</td>
+      <td>Fruit rot, powdery mildew, Die back</td>
+      <td>600</td>
+      <td>500-750</td>
+    </tr>
+    <tr>
+      <td>Tomato</td>
+      <td>Early blight</td>
+      <td>750</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Potato</td>
+      <td>Early blight</td>
+      <td>750</td>
+      <td>500</td>
+    </tr>
+    <tr>
+      <td>Onion</td>
+      <td>Purple blotch</td>
+      <td>750</td>
+      <td>800</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+
+    <div class="tab-content" id="features">
+      <p id="featuresText">
+        <ul>
+  <li>--</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="modeOfAction">
+      <p id="modeOfActionText">
+        <ul>
+  <li>--</li>
+</ul>
+</p>
+    </div>
+
+    <div class="tab-content" id="methodTime">
+      <p id="methodTimeText">
+         <ul>
+  <li>--</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="safety">
+      <ul>
+  <li>--</li>
+</ul>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">© 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>

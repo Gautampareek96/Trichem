@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trichem</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="page-content">
+  <!-- Navbar -->
+  <nav class="navbar">
+    <!-- Left side: logo + hamburger -->
+    <div class="nav-left">
+        <a href="index.html"><div class="logo"><img src="../Trichem/images/LOGO.jpg"></div></a>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+    </div>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Slideshow -->
+  <!-- Image Slider -->
+    <div class="slideshow-container">
+
+        <img class="slide" src="images/img1.jpg" alt="Product 1">
+        <img class="slide" src="images/img2.jpg" alt="Product 2">
+        <img class="slide" src="images/img3.jpg" alt="Product 3">
+
+        <!-- Arrows for Navigation -->
+        <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+        <a class="next" onclick="changeSlide(1)">&#10095;</a>
+
+      <div class="dot-container">
+        <span class="dot" onclick="showSlide(0)"></span>
+        <span class="dot" onclick="showSlide(1)"></span>
+        <span class="dot" onclick="showSlide(2)"></span>
+      </div>
+
+    </div>
+
+    <div class="pestcides">
+      <div class="organic">
+        <p>
+          Trichem is committed to providing top-quality industrial and agricultural chemical products tailored to your needs.
+        
+        </p>
+      </div>
+      <img class="pesticidesimg" src="images/tractor.jpg" alt="pesticides">
+        
+    </div>
+    </div>
+
+    <div class="fungicides">
+      <img class="fungi" src="images/women1.jpg" alt="Fungicides">
+      <div class="fungus">
+        <p>
+          Trichem is trusted by over 2000+ rural & urban farmers.<br>
+          "Helping Farmers Grow Stronger, Healthier Crops."
+        </p>
+      </div>
+      <img class="wormicides" src="images/UREA1.jpg" alt="wormicides">
+    </div>
+
+    <div class="card-carousel-container">
+      <button class="carousel-btn left">&#8249;</button>
+
+      <div class="card-carousel">
+        <div class="card">
+          <img src="images/penmiza 32.jpg" alt="Crop Protection">
+          <h3>CROP PROTECTION</h3>
+          <p>For best crop production trichem offers top quality products.. </p>
+          <a href="../Trichem/products-detail-html/penmiza 32.html">READ MORE →</a>
+        </div>
+
+        <div class="card">
+          <img src="images/chemcore.jpg" alt="Biological">
+          <h3>BIOLOGICAL</h3>
+          <p>We only offer the best scientifically tried & tested products at Trichem.</p>
+          <a href="../Trichem/products-detail-html/chemcore.html">READ MORE →</a>
+        </div>
+
+        <div class="card">
+          <img src="images/green gibb.jpg" alt="Plant Growth">
+          <h3>PLANT NUTRITION & GROWTH REGULATORS</h3>
+          <p>Growers help weak and damaged palnts to regain there health and vitality</p>
+          <a href="../Trichem/products-detail-html/green gibb.html">READ MORE →</a>
+        </div>
+        <!-- Add more cards if needed -->
+      </div>
+      <button class="carousel-btn right">&#8250;</button>
+    </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+
+    <p class="footer-copy">© Copyright 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>   
+</body>
+</html>

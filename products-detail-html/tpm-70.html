@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/product-details.css" />
+
+</head>
+<body>
+    
+    <div class="page-content">
+        <!-- Navbar -->
+        <nav class="navbar">
+        <div class="nav-left">
+        <a href="index.html"><div class="logo"><img src="../images/LOGO.jpg"></div></a>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+        </nav>
+    </div>
+  
+ <main class="product-details-container">
+
+  <!-- Top: Image + Info -->
+  <div class="product-top">
+    <div class="product-image">
+      <img id="productImage" src="../images/tpm-70.jpg" alt="Product Image">
+    </div>
+    <div class="product-info">
+      <h2 id="productName">TPM-70</h2>
+      <p><strong>Composition:</strong> Thiophanate Methyl 70% WP <span id="composition"></span></p>
+      <p><strong>Pack Size:</strong> ----<span id="packSize"></span></p>
+      <p><strong>Class:</strong> Fungicides<span id="class"></span></p>
+      <p><strong>Dose:</strong> According to Crop<span id="dose"></span></p>
+      <p><strong>Direction of Use:</strong> Foliar Spray<span id="directionOfUse"></span></p>
+    </div>
+  </div>
+
+  <!-- Bottom: Tabs -->
+  <div class="product-bottom">
+    <div class="product-tabs">
+      <button class="tab-btn active" data-tab="recommendation">Recommendation</button>
+      <button class="tab-btn" data-tab="features">Features</button>
+      <button class="tab-btn" data-tab="modeOfAction">Mode of Action</button>
+      <button class="tab-btn" data-tab="methodTime">Method & Time of Application</button>
+      <button class="tab-btn" data-tab="safety">Safety Instruction & Antidote</button>
+    </div>
+
+    <div class="tab-content" id="recommendation">
+      <table border="1">
+  <thead>
+    <tr>
+      <th>Crop</th>
+      <th>Diseases</th>
+      <th>CIB DOSE / Ha</th>
+      <th>Water volume litre/ha</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Papaya</td>
+      <td>Powdery mildew</td>
+      <td>715 gm</td>
+      <td rowspan="5" align="center">750-1000</td>
+    </tr>
+    <tr>
+      <td>Apple</td>
+      <td>Scab</td>
+      <td>715 gm</td>
+    </tr>
+    <tr>
+      <td>Bottle gourd</td>
+      <td>Anthracnose</td>
+      <td>1430 gm</td>
+    </tr>
+    <tr>
+      <td>Tomato</td>
+      <td>Ring rot</td>
+      <td>715 gm</td>
+    </tr>
+    <tr>
+      <td>Grapes</td>
+      <td>Powdery mildew, Anthracnose, Rust</td>
+      <td>715 gm</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+
+    <div class="tab-content" id="features">
+      <p id="featuresText">
+        <ul>
+  <li>It contains active ingredient Thiophanate methyl 70% WP.</li>
+  <li>It is a broad-spectrum and systemic fungicide.</li>
+  <li>TPM-70 belongs to benzimidazole group of chemicals.</li>
+  <li>It has both protective and curative action.</li>
+  <li>It controls a wide range of fungal pathogens in various crops.</li>
+  <li>It brings more greenness (Phytotonic effect) to treated plants.</li>
+  <li>It is absorbed by the roots and leaves of treated plants.</li>
+  <li>It has a quick and long duration control.</li>
+  <li>It has a very good curative effect against Anthracnose & Scab.</li>
+  <li>TPM-70 can also be used as a wound protectant for pruning cuts on trees.</li>
+  <li>It is compatible with commonly used pesticides.</li>
+  <li>Should not be mixed with copper based molecules.</li>
+  <li>Suitable for Integrated Pest Management practice.</li>
+  <li>It has lower toxicity thus comparatively safer for mammals and natural enemies.</li>
+  <li>No phytotoxicity has been reported when used as recommended.</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="modeOfAction">
+      <p id="modeOfActionText">
+        <ul>
+  <li>TPM-70 is a broad-spectrum systemic fungicide of benzimidazole group. It acts by both protective and curative action.</li>
+  <li>TPM-70 is rapidly absorbed by the plant through leaf cuticles (transcuticular) and moves locally (intralaminar) throughout the leaf tissue.
+  After absorption, it is metabolized into the principal fungitoxic compound, MBC (methyl benzimidazole carbamate) within the plant.
+  It inhibits cell division, thereby inhibiting the growth of fungus.</li>
+</ul>
+
+</p>
+    </div>
+
+    <div class="tab-content" id="methodTime">
+      <p id="methodTimeText">
+         <ul>
+  <li>Foliar spray is recommended.</li>
+  <li>Slowly add recommended solution to a bucket half-filled with water, stir and empty this prepared solution into recommended/desired amount of water and spray uniformly.</li>
+  <Repeat>It can be used as preventive spray or at the appearance of disease symptoms (curative spray).Repeat spray at an interval of 10 to 15 days as per the disease severity.</li>
+</ul>
+      </p>
+    </div>
+
+    <div class="tab-content" id="safety">
+      <ul>
+  <li>Uniform spray should be advisable.</li>
+  <li>Ensure full coverage of foliage.</li>
+  <li>Spray in the direction of wind.</li>
+  <li>Use proper recommended water volume for better result.</li>
+  <li>Wear safety equipment such as gloves, aprons, masks, etc.</li>
+  <li>Do not smoke, drink, eat or chew anything while spraying.</li>
+  <li>Avoid contact with mouth, eyes and skin.</li>
+  <li>Avoid inhalation of spray mist, fog and vapors.</li>
+  <li>Take bath properly after application.</li>
+  <li>Antidote – No specific antidote is known. Treat symptomatically.</li>
+</ul>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <div class="footer-social">
+      <p>Follow Us at:</p>
+      <div class="social-icons">
+        <a href="#"><img src="images/facebook.jpg" alt="Facebook"></a>
+      </div>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="disclaimer.html">Disclaimer</a> |
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+    <p class="footer-copy">© 2025 Trichem Crop Science Pvt Ltd.</p>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>
